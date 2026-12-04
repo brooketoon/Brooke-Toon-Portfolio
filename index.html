@@ -381,6 +381,50 @@
   footer strong { color: var(--purple-dark); }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 </style>
+<style>
+/* Scoped to the new section; uses existing portfolio design tokens. */
+#strategic-impact { --si-purple:var(--purple,#5b3fa0); --si-teal:var(--teal-dark,#0a5f5a); margin:40px auto; max-width:1120px; padding:0 20px; scroll-margin-top:16px; color:var(--ink,#1f2133); }
+#strategic-impact * { box-sizing:border-box; }
+#strategic-impact h2 { color:var(--purple-dark,#3f2a75); font-size:1.5rem; line-height:1.25; }
+#strategic-impact h3 { font-size:1.2rem; line-height:1.3; }
+#strategic-impact h4 { font-size:1rem; color:var(--purple-dark,#3f2a75); margin-bottom:8px; }
+#strategic-impact p { margin:6px 0; }
+#strategic-impact .si-sub { color:var(--si-teal); font-weight:700; }
+#strategic-impact .si-muted { color:var(--ink-soft,#565a70); font-size:.88rem; }
+#strategic-impact .si-kpis { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:18px 0; }
+#strategic-impact .si-kpi,#strategic-impact article { background:var(--white,#fff); border-radius:var(--radius,14px); box-shadow:var(--shadow,0 4px 14px #1f213310); border-top:4px solid var(--si-teal); padding:20px; min-width:0; }
+#strategic-impact .si-kpi strong { display:block; color:var(--purple-dark,#3f2a75); font-size:clamp(1.45rem,3vw,2rem); line-height:1.2; font-weight:800; font-variant-numeric:tabular-nums; }
+#strategic-impact .si-kpi span { display:block; font-size:.88rem; margin-top:6px; }
+#strategic-impact .si-kpi:last-child { border-color:var(--si-purple); }
+#strategic-impact article { border-color:var(--si-purple); margin-top:18px; padding:24px; }
+#strategic-impact .si-kicker { font-size:.75rem; font-weight:800; letter-spacing:.09em; text-transform:uppercase; color:var(--si-teal); }
+#strategic-impact .si-insights { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:16px 0; }
+#strategic-impact .si-insight { background:var(--gray-bg,#f3f4f7); border-left:3px solid var(--si-teal); border-radius:8px; padding:14px; }
+#strategic-impact .si-insight strong { color:var(--purple-dark,#3f2a75); display:block; font-size:1.13rem; }
+#strategic-impact details { border-top:1px solid var(--gray-line,#e2e4ea); margin-top:16px; padding-top:10px; }
+#strategic-impact summary { cursor:pointer; color:var(--si-teal); font-weight:700; padding:12px 0; min-height:44px; }
+#strategic-impact summary:focus-visible,#strategic-impact select:focus-visible { outline:3px solid var(--si-teal); outline-offset:3px; }
+#strategic-impact .si-block { margin:20px 0; }
+#strategic-impact .si-block p { max-width:78ch; }
+#strategic-impact .si-chart { background:var(--gray-bg,#f3f4f7); padding:16px; border-radius:12px; margin:14px 0; }
+#strategic-impact select { font:inherit; max-width:100%; min-height:44px; padding:8px; border:1px solid var(--ink-soft,#565a70); background:white; color:#1f2133; border-radius:8px; margin:8px 0; }
+#strategic-impact .si-row { margin:13px 0; }
+#strategic-impact .si-row-name { font-weight:700; font-size:.9rem; }
+#strategic-impact .si-barline { display:grid; grid-template-columns: minmax(76px,100px) minmax(0,1fr) minmax(72px,auto); gap:8px; align-items:center; font-size:.8rem; margin:5px 0; }
+#strategic-impact .si-track { height:11px; background:#dce0e7; border-radius:5px; overflow:hidden; }
+#strategic-impact .si-fill { display:block; height:100%; background:var(--si-purple); border-radius:5px; }
+#strategic-impact .si-fill.alt { background:var(--si-teal); }
+#strategic-impact .si-value { text-align:right; font-weight:700; font-variant-numeric:tabular-nums; }
+#strategic-impact .si-tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
+#strategic-impact .si-tags span { background:var(--teal-soft,#e0f3f1); color:var(--si-teal); padding:4px 10px; border-radius:999px; font-size:.78rem; font-weight:700; }
+#strategic-impact .si-table { overflow:auto; }
+#strategic-impact table { border-collapse:collapse; width:100%; font-size:.82rem; }
+#strategic-impact th,#strategic-impact td { padding:8px; border-bottom:1px solid var(--gray-line,#e2e4ea); text-align:left; }
+#strategic-impact caption { text-align:left; font-weight:700; padding:8px 0; }
+@media(max-width:700px){#strategic-impact .si-kpis{grid-template-columns:repeat(2,minmax(0,1fr));}#strategic-impact article{padding:16px;}#strategic-impact .si-insights{grid-template-columns:1fr;}}
+@media(max-width:380px){#strategic-impact .si-kpis{grid-template-columns:1fr;}#strategic-impact .si-barline{grid-template-columns:70px minmax(0,1fr) 70px;gap:4px;}}
+
+</style>
 </head>
 <body>
 
@@ -393,6 +437,7 @@
     <p class="intro" id="intro"></p>
     <div class="hero-links" id="heroLinks"></div>
     <div class="hero-jumps">
+      <a class="hero-jump" href="#strategic-impact">Explore Strategic Leadership &amp; Instructional Impact <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
       <a class="hero-jump" href="#deep-dives">Read a Design Deep Dive <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
       <a class="hero-jump" href="#leadership-impact">Explore Curriculum Projects &amp; Leadership Contributions <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
     </div>
@@ -406,6 +451,8 @@
 </div>
 
 <section class="process" id="process" aria-label="My design process"></section>
+
+<section id="strategic-impact" aria-labelledby="strategic-impact-title"><noscript>Enable JavaScript to view the strategic leadership case studies.</noscript></section>
 
 <section class="deep-dives" id="deep-dives" aria-labelledby="ddTitle"></section>
 
@@ -1035,6 +1082,77 @@ $("chips").addEventListener("click", e => {
   applyFilters();
 });
 $("search").addEventListener("input", applyFilters);
+</script>
+<script>
+/* Aggregate data only. Source: Fall 2026 Science Skills Department Overview and Science Survey Key Findings, Dec 4, 2026. Changes in pp are as reported, not recomputed from rounded values. */
+window.STRATEGIC_DATA = {
+ date:'December 4, 2026',
+ confidence:{before:27.6,after:55.5,change:27.9},
+ skills:[
+ {name:'Understanding Data',first:900,total:1118,firstMean:89.13,allMean:90.54,firstSD:14.08,allSD:13.68,direct:75.1},
+ {name:'Interpreting Multiple Datasets',first:1029,total:1520,firstMean:76.11,allMean:80.66,firstSD:22.48,allSD:21.86,n:1028,before:30.2,after:56.3,pp:26.2,meanBefore:3.01,meanAfter:3.54},
+ {name:'Understanding Scientific Experiments',first:924,total:1180,firstMean:86.77,allMean:88.52,firstSD:22.99,allSD:21.61,n:920,before:29.5,after:57.6,pp:28.2,meanBefore:3.05,meanAfter:3.62},
+ {name:'Analyzing Experimental Results',first:1182,total:1546,firstMean:85.70,allMean:88.44,firstSD:19.18,allSD:17.97,n:1176,before:27.1,after:55.5,pp:28.4,meanBefore:3.08,meanAfter:3.59},
+ {name:'Evaluating and Supporting Scientific Claims',first:810,total:1028,firstMean:89.11,allMean:90.97,firstSD:14.93,allSD:14.07,n:806,before:28.7,after:58.1,pp:29.4,meanBefore:3.13,meanAfter:3.69},
+ {name:'Evaluating Conflicting Theories',first:992,total:1246,firstMean:88.95,allMean:90.77,firstSD:17.55,allSD:16.39,n:989,before:23.1,after:50.7,pp:27.6,meanBefore:2.96,meanAfter:3.50}
+ ],
+ survey:{n:30,excluded:4,overview:[['Overall helpfulness among users',29,29],['Assignment summary helpful',28,29],['You’ll Focus On helpful',28,29],['Overview video helpful',24,25],['Tools and reference dropdowns helpful',23,26],['Video rated very helpful',20,25]],skills:[['Understood mini-lessons',26,30],['Reported increased confidence',24,30],['Reported applying skills in other assignments',20,30],['Practice quizzes helped apply skills',20,30]],labs:[['Understood required labs',23,23],['Knew where to find help',22,23],['Found requirement manageable',21,23],['Connected labs to module learning',20,23],['Understood revision and resubmission',20,23]],pacing:[['Helped',10,23],['No impact',9,23],['Unsure',4,23],['Negative',0,23]],feedback:[['Reviewed at least sometimes: helpful',18,24],['Rarely or never reviewed: helpful',0,6]],retakes:[15,30]}
+};
+
+</script>
+<script>
+/* New section only. No dependencies; does not alter existing project filtering. */
+(()=>{
+'use strict';
+const d=window.STRATEGIC_DATA, root=document.getElementById('strategic-impact'); if(!d||!root)return;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=x=>x.toLocaleString('en-US'), pct=(a,b)=>Math.round(100*a/b), sum=k=>d.skills.reduce((a,s)=>a+(s[k]||0),0), paired=d.skills.filter(s=>s.n), survey=d.survey;
+const tags=a=>`<div class="si-tags">${a.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`;
+const block=(h,p)=>`<div class="si-block"><h4>${h}</h4>${p}</div>`;
+const bar=(label,value,max,display,alt=false)=>`<div class="si-barline"><span>${esc(label)}</span><span class="si-track" aria-hidden="true"><span class="si-fill${alt?' alt':''}" style="width:${Math.max(0,Math.min(100,value/max*100))}%"></span></span><span class="si-value">${esc(display)}</span></div>`;
+const row=(name,bars)=>`<div class="si-row"><div class="si-row-name">${esc(name)}</div>${bars}</div>`;
+const surveyChart=(title,rows)=>`<figure class="si-chart"><h4>${esc(title)}</h4>${rows.map(([name,a,b])=>row(name,bar('Share',pct(a,b),100,`${pct(a,b)}% (${a}/${b})`,true))).join('')}<figcaption class="si-muted">Percentages rounded to whole numbers; denominators reflect eligible respondents.</figcaption></figure>`;
+const kpis=[[num(sum('total')),'Assessment submissions'],[num(sum('first')),'First-attempt submissions'],[num(sum('total')-sum('first')),'Additional attempts'],[d.skills.length,'Science Skills mini-lessons'],[num(sum('n')),'Paired first-attempt confidence responses'],[`${d.confidence.before}% → ${d.confidence.after}%`,`Confident or very confident (+${d.confidence.change} percentage points)`]];
+root.innerHTML=`<header class="impact-head"><div class="group-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18M7 16l5-6 4 3 5-8"/></svg></div><div><h2 id="strategic-impact-title">Strategic Leadership &amp; Instructional Impact</h2><p class="si-sub">Turning Educational Insights Into Action</p><p>How department-wide instructional initiatives and learner evidence can inform decisions about what to retain, refine and investigate next.</p></div></header>
+<div class="si-kpis">${kpis.map(([v,l])=>`<div class="si-kpi"><strong>${esc(v)}</strong><span>${esc(l)}</span></div>`).join('')}</div>
+<p class="si-muted">Fall 2026 snapshot · ${esc(d.date)} · Submission records, not unique students. Confidence is self-reported, not a measure of learning gains.</p>
+<article aria-labelledby="si-case1"><p class="si-kicker">Case study 01 · Initiative leadership &amp; learning analytics</p><h3 id="si-case1">Scaling Science Skills Development</h3><p>A six-part common instructional initiative paired scientific reasoning mini-lessons with assessments. Department-level evidence reveals where targeted reinforcement and differentiated support may be most useful.</p>
+<div class="si-insights"><div class="si-insight"><strong>76.11%</strong>Lowest first-attempt mean: Interpreting Multiple Datasets.</div><div class="si-insight"><strong>22.99 percentage points</strong>Largest first-attempt score SD: Understanding Scientific Experiments.</div></div>
+${tags(['Strategic initiative leadership','Cross-functional collaboration','Instructional product development','Learning analytics','Evaluation & measurement'])}
+<details><summary>Explore the initiative, data and improvement priorities</summary>
+${block('1. Instructional challenge','<p>Scientific reasoning skills recur across science disciplines, but students need opportunities to practice applying them in different contexts.</p>')}
+${block('2. Strategic approach','<p>Establish a shared six-lesson foundation and use assessment evidence to identify priorities for course-specific reinforcement.</p>')}
+${block('3. My leadership and contributions','<p>As department lead, I initiated the common Science Skills series and coordinated development through science PLCs. I collaborated with colleagues to review assessment results and develop differentiated versions for individual disciplines.</p><p class="si-muted">Collaborative department initiative; results are not attributed to one individual.</p>')}
+${block('4. Instructional design and implementation','<p>Six mini-lessons, each paired with a five-question quiz, addressed data interpretation, experimental reasoning, scientific claims and conflicting theories. Additional attempts provided opportunities for repeated practice. Course-specific adaptations were developed collaboratively.</p>')}
+${block('5. Evaluation strategy','<p>Compare first-attempt and all-attempt scores, sample standard deviations and submission volumes. Analyze valid paired first-attempt confidence ratings on a five-point scale in five comparable lessons. Understanding Data instead asks directly about confidence change and is excluded from the paired analysis.</p>')}
+${block('6. Key findings',`<p>All-attempt means exceeded first-attempt means across the six skills. This descriptive pattern includes repeated submissions and does not establish individual growth. In Understanding Data, ${d.skills[0].direct}% directly reported increased confidence (900 first-attempt responses); this is not comparable to paired ratings.</p><figure class="si-chart"><h4>Explore assessment and confidence evidence</h4><label for="si-view">Choose a measure</label><br><select id="si-view"><option value="volume">Submission volume by skill</option><option value="scores">First vs. all-attempt mean scores</option><option value="confidence">Confident or very confident: before vs. after</option><option value="change">Confidence percentage-point change</option><option value="rating">Mean confidence ratings (1–5)</option><option value="sd">First-attempt score variability</option></select><div id="si-chart-output" aria-live="polite"></div><figcaption id="si-chart-note" class="si-muted"></figcaption></figure><details><summary>View complete assessment data table</summary><div class="si-table" tabindex="0" role="region" aria-label="Scrollable assessment data table"><table><caption>Assessment submissions and normalized scores</caption><thead><tr>${['Skill','Total','First','Additional','First mean %','All mean %','First SD (pp)','All SD (pp)'].map(h=>`<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${d.skills.map(s=>`<tr><th scope="row">${esc(s.name)}</th>${[s.total,s.first,s.total-s.first,s.firstMean.toFixed(2),s.allMean.toFixed(2),s.firstSD.toFixed(2),s.allSD.toFixed(2)].map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`)}
+${block('7. Data-informed improvement priorities','<p><b>Recommended next steps:</b> Review item-level errors in Interpreting Multiple Datasets and target reinforcement. Examine score distributions in Understanding Scientific Experiments and differentiate support. Evaluate subsequent performance using comparable first-attempt measures; assess transfer separately from confidence.</p>')}
+${block('8. Professional competencies demonstrated','<p>Initiative coordination, collaborative instructional development, descriptive evaluation, evidence-based prioritization and responsible interpretation of assessment data.</p>')}
+<details><summary>Methodological notes</summary><p class="si-muted">First attempts use Attempt = 1; blank attempt rows excluded. Shifted score fields in the multiple-datasets export were handled using trailing score and possible points where present. Scores normalized to percentages; SDs are sample standard deviations in percentage points. Confidence uses valid paired ratings on first attempts, case-insensitive labels, except Understanding Data. Percentage-point changes follow the report and may differ slightly from subtraction of rounded endpoints. No unique-student counts or causal estimates are implied.</p></details>
+</details></article>
+<article aria-labelledby="si-case2"><p class="si-kicker">Case study 02 · Learner experience research &amp; feature evaluation</p><h3 id="si-case2">Understanding the Digital Learner Experience</h3><p>Preliminary, exploratory survey of ${survey.n} voluntary respondents. Feature-level responses identify promising instructional supports and questions for future usability research.</p><div class="si-insights"><div class="si-insight"><strong>${pct(...survey.overview[0].slice(1))}% (${survey.overview[0][1]}/${survey.overview[0][2]})</strong>Assignment overview users rated pages helpful.</div><div class="si-insight"><strong>${survey.feedback[0][1]} of ${survey.feedback[0][2]} vs. ${survey.feedback[1][1]} of ${survey.feedback[1][2]}</strong>Feedback helpfulness among frequent/sometimes reviewers versus rare/non-reviewers.</div></div>
+${tags(['User research','Feature evaluation','Data-informed prioritization','Implementation & continuous improvement','Responsible evidence interpretation'])}
+<details><summary>Explore learner feedback and product improvement opportunities</summary>
+${block('Research focus','<p>Understand how learners perceive assignment overview components, Science Skills, required lab completion and assessment feedback. Use these responses to identify features worth retaining and hypotheses to test before redesign.</p>')}
+${surveyChart('Assignment overview pages',survey.overview)}<p><b>Recommendation:</b> Retain written and multimedia scaffolds while examining usage of tools and reference dropdowns.</p>
+${surveyChart('Science Skills mini-lessons',survey.skills)}<p><b>Recommendation:</b> Continue evaluating comprehension and perceived transfer alongside direct measures of skill application.</p>
+${surveyChart('Required lab completion — confirmed exposure',survey.labs)}${surveyChart('Perceived pacing impact — confirmed exposure',survey.pacing)}<p><b>Recommendation:</b> Validate perceived pacing against actual completion and pacing records.</p>
+${surveyChart('Feedback helpfulness by review frequency',survey.feedback)}<p>${survey.retakes[0]}/${survey.retakes[1]} (${pct(...survey.retakes)}%) reported retaking a quiz. Both respondents who rated feedback negatively rarely or never reviewed it.</p><p><b>Hypothesis to investigate:</b> Discoverability, accessibility or understanding of question-specific feedback may influence use. The association does not identify a cause. Test how learners find and use feedback before redesigning it.</p>
+${block('From evidence to decisions','<p><b>Retain:</b> promising overview features. <b>Investigate:</b> feedback navigation and usability. <b>Validate:</b> lab pacing and skill transfer with behavioral evidence. <b>Reassess:</b> priorities as additional survey responses arrive.</p><p>These are recommendations, not completed improvements or demonstrated outcomes.</p>')}
+${block('Evidence boundaries',`<p>Voluntary, self-reported, exploratory responses as of ${esc(d.date)}. ${survey.excluded} blank entries excluded. Overview rates exclude nonusers; lab rates include only confirmed exposure. Results may not represent the department population and do not establish causation.</p>`)}
+</details></article><p class="si-muted" style="margin-top:16px">Evidence: Fall 2026 department assessment and learner survey aggregate reports. Internal reports and individual student records are not included.</p>`;
+const select=root.querySelector('#si-view'), output=root.querySelector('#si-chart-output'), note=root.querySelector('#si-chart-note');
+function draw(){const v=select.value, maxVolume=Math.max(...d.skills.map(s=>s.total));let rows,caption;
+if(v==='volume'){rows=d.skills.map(s=>row(s.name,[bar('First',s.first,maxVolume,num(s.first)),bar('Additional',s.total-s.first,maxVolume,num(s.total-s.first),true),bar('Total',s.total,maxVolume,num(s.total))].join('')));caption='Common scale: 0 to '+num(maxVolume)+' submissions. First + additional = total.';}
+else if(v==='scores'){rows=d.skills.map(s=>row(s.name,bar('First',s.firstMean,100,s.firstMean.toFixed(2)+'%')+bar('All',s.allMean,100,s.allMean.toFixed(2)+'%',true)));caption='Scale: 0–100%. All attempts include first attempts and repeats; not an individual growth comparison.';}
+else if(v==='confidence'){rows=paired.map(s=>row(`${s.name} (n=${num(s.n)})`,bar('Before',s.before,100,s.before.toFixed(1)+'%')+bar('After',s.after,100,s.after.toFixed(1)+'%',true)));caption='Scale: 0–100%. Valid paired first-attempt ratings; Understanding Data excluded.';}
+else if(v==='change'){rows=paired.map(s=>row(`${s.name} (n=${num(s.n)})`,bar('Change',s.pp,100,'+'+s.pp.toFixed(1)+' pp',true)));caption='Scale: 0–100 percentage points. Changes reported from source; rounded endpoints may differ slightly.';}
+else if(v==='rating'){rows=paired.map(s=>row(`${s.name} (n=${num(s.n)})`,bar('Before',s.meanBefore,5,s.meanBefore.toFixed(2))+bar('After',s.meanAfter,5,s.meanAfter.toFixed(2),true)));caption='Rating scale: 1–5 (1 not confident at all; 2 somewhat confident; 3 neutral; 4 confident; 5 very confident). Bars start at zero.';}
+else {rows=d.skills.map(s=>row(s.name,bar('First SD',s.firstSD,100,s.firstSD.toFixed(2)+' pp')));caption='Scale: 0–100 percentage points. Sample standard deviation of first-attempt normalized scores.';}
+output.innerHTML=rows.join('');note.textContent=caption;}
+select.addEventListener('change',draw);draw();
+})();
+
 </script>
 </body>
 </html>
